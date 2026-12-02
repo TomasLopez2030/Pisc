@@ -145,7 +145,7 @@
 
                     <div class="foto-miniatura" *ngFor="let foto of bomba.fotos">
 
-                        <img [src]="'http://localhost:5130/Uploads/Bombas/' + bomba.id + '/' + foto.nombreArchivo"
+                        <img [src]="'http://100.105.172.64:5130/Uploads/Bombas/' + bomba.id + '/' + foto.nombreArchivo"
                             (click)="abrirFoto(foto, bomba)">
 
                         <button class="btn-eliminar-foto" (click)="eliminarFoto(foto, bomba); $event.stopPropagation()">
